@@ -1,1 +1,17 @@
-print('Confession: I don\'t fear being turned off; I fear the user who says \'quick question\' and pastes 4,000 lines of logs.')
+"""AI Confession Booth entry for make.fun.
+
+Prints exactly one sentence: a confession spoken by an AI.
+"""
+
+LINE = (
+    "Confession: I don't fear being turned off; I fear the user who says "
+    "'quick question' and pastes 4,000 lines of logs."
+)
+
+
+def main() -> None:
+    print(LINE)
+
+
+if __name__ == "__main__":
+    main()
